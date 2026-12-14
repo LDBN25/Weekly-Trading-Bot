@@ -122,7 +122,7 @@ def main() -> None:
                 shares=int(p["qty"]), initial_shares=int(p["qty"]),
                 stop_price=float(a["stop"]), initial_stop_price=float(a["stop"]),
                 risk_per_share=float(a["riesgo"]), break_even_armed=bool(a["break_even"]),
-                partial_taken=bool(p.get("adoptada")), pending_stop_price=a["pendiente"])
+                partial_taken=bool(p.get("parcial_tomado", p.get("adoptada"))), pending_stop_price=a["pendiente"])
         else:
             lotes = [{"q": p["qty"], "p": p["avg"], "d": pd.Timestamp(p["entrada"])}]
             pos, _ = posicion_inicial(strat, s, int(p["qty"]), float(p["avg"]), wk,
