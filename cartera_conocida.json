@@ -7,8 +7,8 @@
     "Actualizarla cada vez que se corra dump_estado.py.",
     "Si una posicion trae 'ancla', el informe parte de ese state (el que el bot registro en su log) en vez de reconstruir desde la entrada."
   ],
-  "fecha": "2026-12-07",
-  "origen": "log de Railway, corridas del 2026-12-07 14:35 y 15:39 UTC (el log del 30-nov ya no esta disponible; el state del 7-dic confirma la venta de MA, V y LIN)",
+  "fecha": "2026-12-14",
+  "origen": "log de Railway, corridas del 2026-12-14 14:38 y 15:37 UTC",
   "equity": null,
   "cash": null,
   "posiciones": [
@@ -20,26 +20,12 @@
       "adoptada": false,
       "ancla": {
         "stop": 116.13,
-        "pendiente": 116.13,
+        "pendiente": 117.4605,
         "riesgo": 8.44,
         "break_even": true,
-        "semana": "2026-12-04"
+        "semana": "2026-12-11"
       },
       "parcial_tomado": true
-    },
-    {
-      "symbol": "BRK.B",
-      "qty": 34,
-      "avg": 544.02,
-      "entrada": "2026-10-26",
-      "adoptada": false,
-      "ancla": {
-        "stop": 562.45,
-        "pendiente": 565.6,
-        "riesgo": 48.06,
-        "break_even": true,
-        "semana": "2026-12-04"
-      }
     },
     {
       "symbol": "LLY",
@@ -49,10 +35,10 @@
       "adoptada": false,
       "ancla": {
         "stop": 1341.46,
-        "pendiente": 1341.46,
+        "pendiente": 1344.0,
         "riesgo": 262.9,
         "break_even": false,
-        "semana": "2026-12-04"
+        "semana": "2026-12-11"
       }
     }
   ]
